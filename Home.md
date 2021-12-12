@@ -8,7 +8,13 @@ Welcome to our ECE4180 Final Project wiki!
 
 # Table of Content
 * Project Idea
-* Parts List
-* Schematics
+* [Parts List](#parts-list)
+* [Schematics](#schematics)
 * Source Code
 * Future Improvement
+
+# Parts List
+
+
+# Schematics
+
