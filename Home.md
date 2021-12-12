@@ -1,7 +1,14 @@
 # Cat Drinking Water Fountain
 
-Welcome to the 4180_Final_Project wiki!
+Welcome to our ECE4180 Final Project wiki!
 
 **Team Members: Yuxuan Yang, Kelin Yu, Yuqi He, Shiwei Yang**
 
 **Georgia Institute of Technology**
+
+# Table of Content
+* Project Idea
+* Parts List
+* Schematics
+* Source Code
+* Future Improvement
