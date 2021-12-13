@@ -152,3 +152,4 @@ Note: Please configure the Wi-Fi Module(initialize, set mode, and connect to the
 
 
 # Future Improvement
+It seems cats don't really like RGBs. We could use a uLCD screen to display stats.
