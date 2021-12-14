@@ -19,6 +19,7 @@ We all love cats and cats need to drink water. Drinking from a water plate is co
 
 Our project idea is to create a smart cat drinking water fountain that can help us take care of our animal friend. The water fountain consists of a pump to carry water from bottom to top, a water level sensor, a water quality sensor, a LED array to indicate current status, a UV light for sanitizing water, a Wi-Fi module, an external 5V power supply, and an MBed.
 
+![block diagram](https://github.com/dave2929/4180_Final_Project/blob/master/docs/block_diagram.JPG)
 1. The water pump will pump water when there is enough water inside the water fountain and can be controlled by the website.<br />
 1. The water level sensor measures the current water level and displays it on the LED array and the website.<br />
 1. The water quality sensor measures the current water quality and displays it on the LED array and the website.<br />
