@@ -17,7 +17,7 @@ Welcome to our ECE4180 Final Project wiki!
 # Project Idea
 We all love cats and cats need to drink water. Drinking from a water plate is common and dull. Sometimes, we even forget to pour water into the plate.
 
-Our project idea is to create a smart cat drinking water fountain. The water fountain consists of a pump to carry water from bottom to top, a water level sensor, a water quality sensor, a LED array to indicate current status, a UV light for sanitizing water, a Wi-Fi module, an external 5V power supply, and an MBed.
+Our project idea is to create a smart cat drinking water fountain that can help us take care of our animal friend. The water fountain consists of a pump to carry water from bottom to top, a water level sensor, a water quality sensor, a LED array to indicate current status, a UV light for sanitizing water, a Wi-Fi module, an external 5V power supply, and an MBed.
 
 1. The water pump will pump water when there is enough water inside the water fountain and can be controlled by the website.<br />
 1. The water level sensor measures the current water level and displays it on the LED array and the website.<br />
@@ -153,3 +153,9 @@ Note: Please configure the Wi-Fi Module(initialize, set mode, and connect to the
 
 # Future Improvement
 It seems cats don't really like RGBs. We could use a uLCD screen to display stats.
+
+It seems cats also don't really like UV lights. We could add a cover.
+
+A quieter pump can bring less noise but is more expensive.
+
+Well designed mobile app looks better than a web page.
