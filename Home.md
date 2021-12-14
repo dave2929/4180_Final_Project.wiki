@@ -149,6 +149,7 @@ Note: 5V external power supply is required. LED array consists of 4 RGB LEDs bat
 
 # Source Code
 Since the source code is 500 lines long, it is not shown on the wiki page. Source code (main.cpp) can be found in the repo. Please import the source code to MBed Cloud Compiler, compile, and upload to an MBed.
+
 Note: Please configure the Wi-Fi Module(initialize, set mode, and connect to the internet) appropriately before running this program.
 
 
